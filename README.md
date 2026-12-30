@@ -119,7 +119,7 @@ TetherGuard/
 
 ### Android
 
-Open the `android/` project in Android Studio with its compatible SDK 37 and Gradle/JDK environment. Configure the local SDK path on your own machine; do not commit `local.properties`.
+Open the `android/` project in Android Studio with its compatible SDK 37, Gradle 9.6.0 and Java 25 daemon toolchain environment. Configure the local SDK path on your own machine; do not commit `local.properties`.
 
 From Windows PowerShell:
 
@@ -144,8 +144,9 @@ The builder runs smoke checks and writes the portable package under `windows/dis
 
 ## Validation and current status
 
-The beta.4 Android runtime source was promoted from the tested Stage 19.7 source tree without runtime changes. The Windows runtime was preserved except for the version value. The maintainer reported successful Android builds/lint, signing, on-device monitoring tests, external and background behavior checks, and Windows release tests. Host fixture results and the exact release artifact hashes are recorded in the documentation.
+The beta.4 Android runtime source was promoted from the tested Stage 19.7 source tree without runtime changes. For the source repository, two unused legacy debug-only Shizuku dependencies were removed and the local Gradle ZIP reference was replaced with an official checksum-pinned distribution URL. The separately staged Android and Windows source builds succeeded on the maintainer’s development PC; the rebuilt executables are not substitutes for the tested distribution artifacts. The Windows runtime was preserved except for the version value. The maintainer reported successful Android builds/lint, signing, on-device monitoring tests, external and background behavior checks, and Windows release tests. Host fixture results and the exact release artifact hashes are recorded in the documentation.
 
+- [Beta.4 release notes](docs/RELEASE-NOTES.md)
 - [Testing and evidence](docs/TESTING.md)
 - [Release checklist](docs/RELEASE-CHECKLIST.md)
 - [Known limitations and security reporting](SECURITY.md)
