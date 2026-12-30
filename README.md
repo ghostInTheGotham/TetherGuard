@@ -163,6 +163,8 @@ This project prioritizes a transparent, supported consumer workflow rather than 
 
 Developed by **Nikhil Kumar** as a cross-platform engineering project.
 
-The private beta is currently being prepared for a public-facing release. Until a project-wide license is selected by the maintainer, do not assume the original application code is open source or licensed for redistribution. Third-party components retain their own notices and licenses. See [third-party notices](THIRD_PARTY_NOTICES.md).
+The maintainer has selected the [MIT License](LICENSE) for TetherGuard's original code and project documentation to which the maintainer holds rights. Third-party code, libraries, bundled runtimes and assets retain their own applicable terms and notices. See [third-party notices](THIRD_PARTY_NOTICES.md). The repository and beta distribution remain private pending final approval; selecting a license does not establish that redistribution obligations for bundled dependencies have been fully reviewed.
+
+The maintainer has reviewed a 76-second product demonstration using real beta.4 captures, including Safe Preview and separately captured recovery. Network identifiers and unrelated status-bar information were removed. See the [demonstration record](docs/DEMO-SCRIPT.md). The approved video will be shared separately or as a release asset after the publication decision.
 
 For security issues, use the private contact instructions in [SECURITY.md](SECURITY.md). Never publish pairing secrets, payment information, full unredacted logs or signing material in an issue.

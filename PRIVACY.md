@@ -63,7 +63,7 @@ Android and Windows provide their own permission, notification and security cont
 
 ## 7. Voluntary testing and issue reports
 
-If you choose to contact the developer, a support report may include app and OS versions, phone model, steps to reproduce a problem, relevant status and an optional redacted screenshot. Use the private contact through which you received the beta. This information is supplied voluntarily for investigating and resolving the reported issue rather than automatically collected by the app.
+If you choose to contact the developer, a support report may include app and OS versions, phone model, steps to reproduce a problem, relevant status and an optional redacted screenshot. Use the private contact through which you received the beta. When the public-release private vulnerability reporting channel is enabled, security reports may be submitted through GitHub as described in [SECURITY.md](SECURITY.md). GitHub handles those submitted reports under its own service terms and privacy policies; this is a voluntary external contact channel, not application telemetry. This information is supplied voluntarily for investigating and resolving the reported issue rather than automatically collected by the app.
 
 Do not send private pairing QR images, keys, signing files, passwords, payment information, phone numbers, unique hardware identifiers, private network details or unredacted logs. Only provide the minimum necessary information. Contact the maintainer through the same channel for questions about information you submitted or to request its deletion; handling of that report may also be subject to the messaging platform's retention rules.
 

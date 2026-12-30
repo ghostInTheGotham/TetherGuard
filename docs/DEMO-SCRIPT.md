@@ -1,6 +1,8 @@
 # TetherGuard beta.4 — demonstration plan
 
-**Target:** a 60–90 second silent or narrated portfolio demo using actual beta.4 builds. **Status:** capture pending. No claim of automatic hotspot shutdown. No music required.
+**Status:** The maintainer reviewed and approved the 76-second 1080×1350 silent beta.4 product demonstration. The original recording ends at simulated recommendation; recovery is shown from a separate real screenshot, explicitly labeled. Original audio was omitted. Network identifiers were covered by opaque redactions, unrelated status bars cropped, and 1.5× playback of the grace-period segment labeled. No claim of automatic hotspot shutdown. The raw footage remains private.
+
+The table below is the original capture plan, retained for reference (not exact final edit timestamps).
 
 | Time | Capture | Suggested narration / caption |
 | --- | --- | --- |
@@ -24,3 +26,23 @@
 - [ ] Keep the original hotspot on throughout Safe Preview. Label time cuts honestly. Stop both monitors after capture.
 
 If a security product or payment app blocks an operation, stop rather than bypassing protections. Do not show the private repository URL as a public download or promise broad compatibility before the release decision.
+
+
+## Final edit record
+
+| Time | Material |
+| --- | --- |
+| 0–6 s | Branding and product description |
+| 6–13 s | Problem and Android ready state |
+| 13–21 s | Windows companion (network fields redacted) |
+| 21–29 s | Safe Preview discovery and enrollment |
+| 29–36 s | Verified presence |
+| 36–48 s | Quiet state and grace period (1.5× playback) |
+| 48–56 s | Simulated recommendation |
+| 56–61 s | Dry-run session details |
+| 61–68 s | Recovery (separate still) |
+| 68–76 s | Technology stack and manual-shutdown limitation |
+
+Approved demonstration SHA-256: `90FB3C85C2B9DE09C20FF2AF7D17B630542C0BDFF9D057FFE0B4ABDE82C81B33`.
+
+The approved video is a separate distribution deliverable rather than an application source file. Its approval does not imply approval to publish the repository or beta binaries.

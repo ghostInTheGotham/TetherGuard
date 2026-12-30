@@ -44,4 +44,4 @@ The original Android release APK is scheme-v2 signed, with the established relea
 
 Read the [user manual](TetherGuard-Beta4-User-Manual.pdf) and [security guidance](../SECURITY.md). Pair in private, enable monitoring notifications, start with Safe Preview and stop both monitors after verifying recovery. The user must manually operate the hotspot switch when appropriate.
 
-No public distribution, license choice, vulnerability-reporting contact or release announcement is implied by these draft notes. Complete the [release checklist](RELEASE-CHECKLIST.md) before changing visibility or publishing binaries.
+The maintainer selected MIT for original project code and documentation (see [LICENSE](../LICENSE)); third-party terms still apply. GitHub private vulnerability reporting is the selected public-beta security channel, to be enabled and verified at the approved public visibility transition. The 76-second redacted product demonstration has been reviewed by the maintainer. No public release or full third-party license audit is implied. Complete the [release checklist](RELEASE-CHECKLIST.md) before changing visibility or publishing binaries.
