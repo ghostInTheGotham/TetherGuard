@@ -1,0 +1,251 @@
+{
+  "sourceVersion": "0.1.0-dev.19.7",
+  "candidateVersion": "0.1.0-beta.4",
+  "files": [
+    {
+      "path": "app/src/androidTest/java/dev/smarthotspot/lab/ExampleInstrumentedTest.kt",
+      "text": true,
+      "sha256": "b9be578d007db1a5e2818d1677238213443bf59a277b4d35a894b38fd712c819"
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "text": true,
+      "sha256": "b045401c6b1a8ecd6e74768cf14e76252c4f80c85bdb5e488fdf09a7244f0cac"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/AuthHeartbeatReceiver.java",
+      "text": true,
+      "sha256": "62d1b87ffee26891ca148adb1542d9de90e0cb3d871b9c3ecbb8f222055fa2c6"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/AutomaticConsent.java",
+      "text": true,
+      "sha256": "bed7fb57c914a860582a815d256244a6243804183c335666b0ec7c11deada48b"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/BackgroundPresenceService.kt",
+      "text": true,
+      "sha256": "0840d5234c20d1d9fdddfbe1c59ff1c19d79260d611169fe7990b535b79040ee"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/ConsumerPresenceMonitor.java",
+      "text": true,
+      "sha256": "8b022532df4874f92a0534b29ea4eaebce64ad07bcc6381348966014b999d037"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/ConsumerRecommendationPolicy.java",
+      "text": true,
+      "sha256": "5a1633195913856b82ed038f86373ac60900aa358e6a932889ce653e8aae7b5d"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/DecisionMonitor.java",
+      "text": true,
+      "sha256": "b2433bbdda7c866b1362ad8a863f731e6c1462dcc803e7f6a1928f27d4022336"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/DeviceSetupUi.kt",
+      "text": true,
+      "sha256": "5723e074d1c044ea9c7b44ce8fe14727f7d34e09bb8b4ed596efb0afeae1bd5e"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/HotspotProbe.kt",
+      "text": true,
+      "sha256": "3753eccac72cbc78e961f896670a50d84a144c7a854e5c44c5203c10eeced740"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/LiveSessionPanel.kt",
+      "text": true,
+      "sha256": "dfaae72c076eae513363b26781e893c66909aa263162193f98602c58bdf8174e"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/LiveSessionSnapshot.java",
+      "text": true,
+      "sha256": "672d7aa81d8e10b22c81b6198782743842fa884c2ac205e36be8b1e52e9f02a5"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/MainActivity.kt",
+      "text": true,
+      "sha256": "043da5b4335015f4bb20adbb0f29837287f0c545b618610feb800432378d36eb"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/ManualShutdownController.kt",
+      "text": true,
+      "sha256": "1bbd8d9f190a98f6ce04c2823c4e664f0880be0e09af56f8bfd8821f9b9f5ba7"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/MonochromeDashboard.kt",
+      "text": true,
+      "sha256": "8c68643869800b9d34647a75a3eccd435c2cb4e49ff5b15147e3e9fa62e10778"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/MultiDeviceMonitor.java",
+      "text": true,
+      "sha256": "cd252ac098dfc3be1ab94e06e393a2b246c6399e101622a7040b149891a6cb57"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/OverviewNavigation.kt",
+      "text": true,
+      "sha256": "a9112f23fc5d7bb413aa6a09cb3b51643b50699970982169f2dfab3501c76be0"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/PairingCode.java",
+      "text": true,
+      "sha256": "20be7732a61308448cf1b4511555018ebfa7541fbd20ce7072856d3956ef1210"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/PairingPanel.kt",
+      "text": true,
+      "sha256": "8a3aa81ce6a5c5f4bdbbd0a5070df0f0a1c2805e11b6ec15c25f4e69de342232"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/PresenceMonitor.java",
+      "text": true,
+      "sha256": "f921a0245ee4c8d8c6b94c7185050b6c375a8e9ce63d2dc152caa64aba4a3fd7"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/SessionPreferences.kt",
+      "text": true,
+      "sha256": "d219d03dc52773b82d9e036a0c7a87264165724b9b4cfbc0ba25099a0cc12e7b"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/TrustedDeviceRegistry.kt",
+      "text": true,
+      "sha256": "80a10c87c3de411f539c31352f11d6752c66114c7fad7c409bebf92ed7d6f51d"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/ui/theme/Color.kt",
+      "text": true,
+      "sha256": "3fcc43d26d9eaf5e8417477394c94aa5fd811943123770148ee347c4979d2812"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/ui/theme/MonochromeTheme.kt",
+      "text": true,
+      "sha256": "185f71631fe0df430ccf6d05c6c53814f3f3dca7e8e58b53f5ee19d563c4d653"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/ui/theme/Theme.kt",
+      "text": true,
+      "sha256": "ae0b8681b76e643ef04f6cb9cc953c5c20abf849e28a816043f5e7456afcddf9"
+    },
+    {
+      "path": "app/src/main/java/dev/smarthotspot/lab/ui/theme/Type.kt",
+      "text": true,
+      "sha256": "880f05ff526887971efb91e722a4068c523449dcb33bd7f525aa675a07597984"
+    },
+    {
+      "path": "app/src/main/keepRules/rules.keep",
+      "text": true,
+      "sha256": "cd9f36ade2d8604e1b7cf24eff5b171f9c0816c0aa013ba7eb55be4fe2e1dac7"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher_background.xml",
+      "text": true,
+      "sha256": "05fecede2a4ca15c4800e738df2a0cf365a2bca934985fa70691d875db0c8fd1"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher_foreground.xml",
+      "text": true,
+      "sha256": "59871b8a0b82992e48b592bdbe5f8b8a0af7bf0a6c667c0dac87832c236bbb07"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_tetherguard_mark.xml",
+      "text": true,
+      "sha256": "7aaec23041caac43abaa793f353f7eaeb5666d63462d244ec5305e514c9a9b17"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_tetherguard_notification.xml",
+      "text": true,
+      "sha256": "2b4e066c0d80e2435f47e701929bc9317bbc803d86e7ce84f9685a6260cddfb5"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi/ic_launcher.xml",
+      "text": true,
+      "sha256": "88f7653499ef524126ea5018a99baf9cc3269e7e584d6205dfdd76db39f39cc0"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi/ic_launcher_round.xml",
+      "text": true,
+      "sha256": "88f7653499ef524126ea5018a99baf9cc3269e7e584d6205dfdd76db39f39cc0"
+    },
+    {
+      "path": "app/src/main/res/mipmap-hdpi/ic_launcher.webp",
+      "text": false,
+      "sha256": "a41fe596c98a1348ca6c0b185733f4659264e09d598d43b6e9a08bf0dcf7664b"
+    },
+    {
+      "path": "app/src/main/res/mipmap-hdpi/ic_launcher_round.webp",
+      "text": false,
+      "sha256": "7bf4fb63d80a15393ed060cb6da443db943f0a25788e72e38b4ca5209c6786c6"
+    },
+    {
+      "path": "app/src/main/res/mipmap-mdpi/ic_launcher.webp",
+      "text": false,
+      "sha256": "78a183e46a22da06ebd626c8d097599cf88ba4a5584cceeb6ba33ae2d398b232"
+    },
+    {
+      "path": "app/src/main/res/mipmap-mdpi/ic_launcher_round.webp",
+      "text": false,
+      "sha256": "c01ee7780434c4b0feeec62b98dcfc9fa0bff4571dc5dd1964b1bd8e78c98e49"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xhdpi/ic_launcher.webp",
+      "text": false,
+      "sha256": "80811999e651fa90b444eef1f6bccbd0d87d950c07b54f1e3c5bf9b29286ddf8"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp",
+      "text": false,
+      "sha256": "1f50349baa8cbc41faabc4e071d27e47fd06430ed061a5aed7a4dec1a09321fc"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher.webp",
+      "text": false,
+      "sha256": "5434f85d88e7834bc9760d0fb9e526035affcaf2be89eeb6f2b9140255cafb18"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp",
+      "text": false,
+      "sha256": "819b97c4957e71152e281dc4fc41136becc66e8996ca4747821efb4320265f57"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "text": false,
+      "sha256": "f5ea26f4d2e74d5b2cbfb1cb295d793879245a8a58ef5942c56d3cdbfe86c9c2"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp",
+      "text": false,
+      "sha256": "c6fccad3135844ce3cf0c32fff8ee0552e8c05a8014d9d88ee1ea7fa6b17d3d2"
+    },
+    {
+      "path": "app/src/main/res/values/colors.xml",
+      "text": true,
+      "sha256": "b5626527d503417f0d8e5b1e08f338de7b31173bf0e122815f03e64932adbd88"
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "text": true,
+      "sha256": "0c372a598a008db165f14e649d5abeaa7ccf41ab56ce9d705df94cd29925d326"
+    },
+    {
+      "path": "app/src/main/res/values/themes.xml",
+      "text": true,
+      "sha256": "3d4646bd642f2d9f1ce996875a395a204114370520d1874a83842727bfe1a5cc"
+    },
+    {
+      "path": "app/src/main/res/xml/backup_rules.xml",
+      "text": true,
+      "sha256": "865cae97840e81b9950d70457a05c5c1125a68364b0a83f44cd3daa030bc7e96"
+    },
+    {
+      "path": "app/src/main/res/xml/data_extraction_rules.xml",
+      "text": true,
+      "sha256": "cb029b35db0e976c087100424e16e14a6256b46962398887520e51508c3b5842"
+    },
+    {
+      "path": "app/src/test/java/dev/smarthotspot/lab/ExampleUnitTest.kt",
+      "text": true,
+      "sha256": "76faf02bd485ea39908cb6fdb0fdc182f606d1d7c35ec3db5c6b24da8135b34e"
+    }
+  ]
+}

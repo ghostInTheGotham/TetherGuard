@@ -1,0 +1,27 @@
+TetherGuard visual identity
+===========================
+Name: TetherGuard
+Positioning: Trusted-device monitoring for your hotspot.
+Icon: an original outlined shield surrounding a Wi-Fi signal. It represents
+authenticated device presence, not a promise of automatic shutdown or a
+security certification.
+
+Core palette:
+  #151515  Charcoal background
+  #202020  Surface
+  #2C2C2C  Raised controls
+  #F1F1F1  Primary mark and text
+  #BDBDBD  Secondary text
+  #484848  Borders
+
+Windows tray only: #98A7BD idle, #39C6AF active, #FFCC80 waiting/paused.
+Status also appears in text; color alone is not the status indicator.
+Android theme continues to support dark/light modes and launcher tinting.
+
+TetherGuard-Logo.png is the original 512px transparent master preview.
+Android uses native vector resources, adaptive launcher layers and density
+fallbacks. Windows uses an ICO with nine resolutions, a small PNG header
+mark and separate transparent PNG tray variants.
+GenerateBrand.py documents the common geometry and regeneration process.
+The delivered assets are pre-generated; regenerating with a different
+Pillow version may change binary hashes, so do not regenerate before patching.

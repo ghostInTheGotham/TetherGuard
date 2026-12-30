@@ -1,0 +1,28 @@
+TetherGuard 0.1.0-beta.4 | Release summary
+======================================
+Release channel: beta
+Android: package dev.smarthotspot.lab, versionCode 10, min API 36, target API 37
+Windows: portable x64, unsigned executable package
+
+Highlights since the earlier beta.3:
+- Refined minimal monochrome Android and Windows interfaces.
+- Streamlined Android setup, trusted-device management and live session view.
+- Unified shield-and-Wi-Fi branding.
+- Preserved authenticated device enrollment, heartbeat-based presence
+  tracking, grace periods, recommendation withdrawal and Safe Preview.
+- Manual shutdown guidance only. No Accessibility service.
+- Optional Windows startup opens idle; no automatic monitoring.
+
+Version promotion from Stage 19.7 is metadata-only for the Android app;
+Windows runtime sources/assets are unchanged except the version value.
+
+Known limitations
+- No automatic hotspot shutdown; no claim of blocking untrusted clients.
+- Presence is based on authenticated enrolled devices, not traffic inspection
+  or a complete inventory of connected hotspot clients.
+- Android 16+ and Windows x64 are required; OEM/network compatibility varies.
+- Windows executables are unsigned; security warnings must not be bypassed.
+- Android release certificate is consistent with prior beta releases.
+  Signing and checksum verification are not a guarantee of security.
+- Compatibility on other phone models, Windows setups and payment apps
+  is not guaranteed. Do not infer broad compatibility from local tests.

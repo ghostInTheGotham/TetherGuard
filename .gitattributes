@@ -1,0 +1,3 @@
+# The release checkpoint includes raw-byte hashes for Windows source/assets.
+# Preserve tracked file bytes instead of platform-specific newline conversion.
+* -text

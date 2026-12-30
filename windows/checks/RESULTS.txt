@@ -1,0 +1,84 @@
+Packaging fixtures: 31 PASS
+Startup and fail-closed UI fixtures: 34 PASS
+PASS: 51 system tray policy, fake backend and GUI dispatch assertions.
+PASS: 64 checks; includes independent QR decode, local key preservation, mocked storage, watchdog EOF and companion launch gating.
+PASS 1: Branded Windows title icon requested
+PASS 2: Header logo loaded and retained
+PASS 3: Fresh dashboard does not start the sender or authorize ownership
+PASS 4: Start disabled initially
+PASS 5: Pause/stop disabled initially
+PASS 6: start_button invokes the existing start handler
+PASS 7: pause_button invokes the existing pause_resume handler
+PASS 8: stop_button invokes the existing stop handler
+PASS 9: pair_button invokes the existing open_pairing handler
+PASS 10: refresh_button invokes the existing refresh handler
+PASS 11: startup_button invokes the existing open_startup handler
+PASS 12: hide_button invokes the existing hide_to_tray handler
+PASS 13: confirm_box invokes the existing controls handler
+PASS 14: Device changes use existing consent reset
+PASS 15: Network changes use existing consent reset
+PASS 16: Route selection alone cannot start
+PASS 17: Valid explicit selection and authorization enable Start
+PASS 18: Enabling the button does not start monitoring
+PASS 19: Responsive canvas uses viewport width 960
+PASS 20: Resize preserves widget instances
+PASS 21: Resize preserves selection and current authorization
+PASS 22: Responsive canvas uses viewport width 560
+PASS 23: Resize preserves widget instances
+PASS 24: Resize preserves selection and current authorization
+PASS 25: Responsive canvas uses viewport width 960
+PASS 26: Resize preserves widget instances
+PASS 27: Resize preserves selection and current authorization
+PASS 28: Changing selection clears authorization
+PASS 29: Start disabled during network scan
+PASS 30: Active monitoring shows the original pause/stop controls
+PASS 31: Identity, route, pairing and startup locked while active
+PASS 32: Paused mode shows Resume
+PASS 33: Stopping locks repeated control requests
+PASS 34: Sender exit restores idle and revokes authorization
+PASS 35: No automatic restart after sender exit
+PASS 36: Consumer manual-only shutdown disclosure present
+PASS 37: Matching monochrome dashboard palette
+PASS 38: Beta candidate version is correct
+Beta.4 UI contract: 38 PASS (headless widget fixtures).
+PASS 1 Supported IDs
+PASS 2 Rejected unsafe device ID ''
+PASS 3 Rejected unsafe device ID 'LAPTOP01'
+PASS 4 Rejected unsafe device ID 'x'
+PASS 5 Rejected unsafe device ID 'a/../../'
+PASS 6 Rejected unsafe device ID 'con'
+PASS 7 Rejected unsafe device ID 'lpt1'
+PASS 8 Rejected unsafe device ID 'laptop001'
+PASS 9 Rejected unsafe device ID 'a b'
+PASS 10 Only valid key filenames listed
+PASS 11 Valid private hotspot route
+PASS 12 Single network object accepted
+PASS 13 Rejected public gateway
+PASS 14 Rejected public source
+PASS 15 Rejected different subnet
+PASS 16 Rejected same source/gateway
+PASS 17 Rejected network address
+PASS 18 Rejected broadcast
+PASS 19 Rejected invalid prefix
+PASS 20 Rejected down adapter
+PASS 21 Rejected missing index
+PASS 22 Rejected invalid local
+PASS 23 Network profile change invalidates selection
+PASS 24 IP change invalidates selection
+PASS 25 Structured heartbeat count
+PASS 26 Challenge event distinguished
+PASS 27 Pause acknowledgment
+PASS 28 Malformed count ignored
+PASS 29 Untrusted log does not drive control state
+PASS 30 Companion verifies authenticated UDP challenge
+PASS 31 Receiver verifies actual heartbeat HMAC
+PASS 32 Pause delivered over private pipe
+PASS 33 Pause sends no heartbeat or new hello
+PASS 34 Resume delivered over private pipe
+PASS 35 Resume creates new authenticated challenge
+PASS 36 Stop delivered over private pipe
+PASS 37 Stop exits cleanly
+PASS 38 Closed parent pipe stops even while paused
+PASS 39 Wrong-key phone challenge rejected
+PASS 40 Bad challenge never sends heartbeat
+All 40 companion assertions passed.

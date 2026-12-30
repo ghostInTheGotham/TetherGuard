@@ -1,0 +1,187 @@
+PASS 1 Both start waiting
+PASS 2 Wrong key cannot open laptop01 session
+PASS 3 Unregistered identity allocates no state
+PASS 4 Authenticated hello is not presence
+PASS 5 Wrong socket endpoint rejected
+PASS 6 First authenticated laptop01 heartbeat
+PASS 7 Replay cannot refresh presence
+PASS 8 Cross-device heartbeat rejected
+PASS 9 Independent challenges
+PASS 10 Wrong key with valid challenge rejected
+PASS 11 Independent authenticated counters
+PASS 12 One device quiet, other still active
+PASS 13 Quiet expired session cannot recover without fresh challenge
+PASS 14 Recovery with independent new session
+PASS 15 Old session cannot overwrite recovered session
+PASS 16 Pending hello does not reset current session
+PASS 17 Renewed session accepts first authenticated heartbeat
+PASS 18 Pending challenge expires after four seconds
+PASS 19 Invalid tag cannot refresh presence
+PASS 20 Invalid tag did not advance sequence
+PASS 21 Oversized packet rejected
+PASS 22 Clock regression is unknown
+PASS 23 Both quiet independently
+PASS 24 Independent UI status
+All 24 assertions passed.
+PASS 1 Zero verified devices never recommend, even after 60 s
+PASS 2 Authenticated HELLO does not enroll a device
+PASS 3 Wrong-key heartbeat does not start discovery
+PASS 4 First verified heartbeat starts ten-second discovery
+PASS 5 One enrolled of three saved
+PASS 6 Offline paired identity shown separately
+PASS 7 Discovery does not recommend even just before expiry
+PASS 8 Discovery complete; one enrolled quiet device starts full grace
+PASS 9 No recommendation one ms early
+PASS 10 Only laptop01 verified; recommendation after silence plus grace
+PASS 11 Replayed heartbeat cannot cancel recommendation
+PASS 12 Unknown sender cannot enroll or withdraw recommendation
+PASS 13 Late HELLO alone cannot cancel
+PASS 14 Forged late heartbeat does not cancel
+PASS 15 Late trusted laptop02 joins and immediately withdraws recommendation
+PASS 16 Late enrollment increases participant count
+PASS 17 Late device keeps hotspot ON until its own silence threshold
+PASS 18 Late device absence begins completely fresh grace
+PASS 19 Third device first verifies during grace and cancels it
+PASS 20 Third late identity remains enrolled
+PASS 21 First old recommendation time does not survive late enrollment
+PASS 22 All enrolled quiet for full thresholds; new recommendation
+PASS 23 Second identity within window joins without restarting discovery
+PASS 24 Original discovery endpoint retained; second active device keeps hotspot on
+PASS 25 Grace starts only when last enrolled identity is quiet
+PASS 26 Never-enrolled third identity does not block
+PASS 27 Previously enrolled device recovery withdraws recommendation
+PASS 28 Grace pending until absolute deadline
+PASS 29 Session expiry wins over simultaneous recommendation
+PASS 30 Late packets cannot revive expired decision
+PASS 31 Stale receiver tick fails closed
+PASS 32 New session restores neither participants nor authorization
+PASS 33 Dry-run mode never grants shutdown authority
+PASS 34 Enrollment is rejected for non-decision receiver
+All 34 enrollment assertions passed.
+PASS 1 Socket starts waiting with no participants
+PASS 2 One real UDP identity enrolls
+PASS 3 Offline other identities do not block dry-run recommendation
+PASS 4 Late real UDP heartbeat clears recommendation
+PASS 5 Late laptop02 quiet; fresh grace
+PASS 6 Third device joins during grace and clears it
+PASS 7 Worker never authorizes action
+PASS 8 New full grace completes only after last enrolled device quiet
+PASS 9 Original deadline closes receiver
+PASS 10 Receiver thread terminated
+PASS 11 UDP port released
+All 11 enrollment worker assertions passed.
+PASS 1 No review offer with zero participants
+PASS 2 No ticket during discovery
+PASS 3 No ticket during grace
+PASS 4 Recommendation with one enrolled identity
+PASS 5 Late enrollment withdraws review offer
+PASS 6 Old dialog cannot claim withdrawn ticket
+PASS 7 Full fresh absence issues a different ticket
+PASS 8 Old ticket rejected even during a later recommendation
+PASS 9 One-use claim only
+PASS 10 Late trusted enrollment revokes a claimed lease
+PASS 11 Old claimed lease cannot revive after fresh grace
+PASS 12 No retry authorized after one claim
+PASS 13 Original deadline retained; no valid lease
+PASS 14 Worker closed
+PASS 15 UDP port released
+All 15 session-review assertions passed.
+PASS 1 Custom 7-minute worker/consent/policy share deadline
+PASS 2 Zero participants never authorize even with fresh consent
+PASS 3 Only laptop01 enrolls during discovery
+PASS 4 Configured 20+30 timing exceeds old 30-second threshold
+PASS 5 Previously offline laptop02 cancels grace
+PASS 6 Late join preserves unused start authorization
+PASS 7 No authorization before fresh full 20+30 grace
+PASS 8 Live recommendation permits single automatic claim
+PASS 9 All independent handoff guards valid before late arrival
+PASS 10 Second automatic claim rejected
+PASS 11 Late third identity after claim invalidates dispatch lease
+PASS 12 Quiet again cannot revive consumed lease or start consent
+PASS 13 Terminal cleanup revokes both authorities
+PASS 14 Worker stopped
+PASS 15 UDP port released
+PASS 16 Lock during discovery enters review
+PASS 17 Post-lock absence permits review but never automatic action
+PASS 18 Late join post-lock invalidates prior review offer
+PASS 19 Fresh recommendation cannot restore revoked automatic authority
+PASS 20 Fresh explicitly confirmed review can claim one lease
+PASS 21 Post-lock review handoff canceled by late trusted device
+PASS 22 Original deadline wins over all handoff evidence
+PASS 23 Worker stopped
+PASS 24 UDP port released
+PASS 25 Short session cannot finish long thresholds
+PASS 26 One-minute deadline expires without recommendation
+PASS 27 Worker stopped
+PASS 28 UDP port released
+Session-aware hybrid integration checks passed.
+PASS: 255 startup-policy assertions (API 26-40; all flags).
+PASS 1 No alert without evidence
+PASS 2 New recommendation alerts
+PASS 3 Same ticket does not repeat alert
+PASS 4 Recovery/expiry withdraws alert
+PASS 5 Fresh recommendation alerts again
+PASS 6 Changed ticket replaces alert
+PASS 7 Safe preview never alerts
+PASS 8 Preview cannot retain a prior alert
+PASS 9 User-operated settings gate 0
+PASS 10 User-operated settings gate 1
+PASS 11 User-operated settings gate 2
+PASS 12 User-operated settings gate 3
+PASS 13 User-operated settings gate 4
+PASS 14 User-operated settings gate 5
+PASS 15 User-operated settings gate 6
+PASS 16 User-operated settings gate 7
+PASS 17 User-operated settings gate 8
+PASS 18 User-operated settings gate 9
+PASS 19 User-operated settings gate 10
+PASS 20 User-operated settings gate 11
+PASS 21 User-operated settings gate 12
+PASS 22 User-operated settings gate 13
+PASS 23 User-operated settings gate 14
+PASS 24 User-operated settings gate 15
+PASS 25 User-operated settings gate 16
+PASS 26 User-operated settings gate 17
+PASS 27 User-operated settings gate 18
+PASS 28 User-operated settings gate 19
+PASS 29 User-operated settings gate 20
+PASS 30 User-operated settings gate 21
+PASS 31 User-operated settings gate 22
+PASS 32 User-operated settings gate 23
+PASS 33 User-operated settings gate 24
+PASS 34 User-operated settings gate 25
+PASS 35 User-operated settings gate 26
+PASS 36 User-operated settings gate 27
+PASS 37 User-operated settings gate 28
+PASS 38 User-operated settings gate 29
+PASS 39 User-operated settings gate 30
+PASS 40 User-operated settings gate 31
+All 40 consumer policy assertions passed.
+PASS 1 Fixed inventory starts with no participants
+PASS 2 No presence without authenticated heartbeat
+PASS 3 Original deadline and full progress
+PASS 4 Ceiling for display; expiry never becomes negative
+PASS 5 Stale and backwards-clock display rejected
+PASS 6 HELLO does not change display enrollment
+PASS 7 Forged packet cannot enroll UI row
+PASS 8 First verified heartbeat starts exact discovery countdown
+PASS 9 Active and not-enrolled remain distinct
+PASS 10 Just verified age
+PASS 11 Exact silence boundary starts full grace
+PASS 12 Quiet row retains verified age
+PASS 13 Published snapshots never mutate
+PASS 14 No mutable inventory exposed
+PASS 15 Countdown cannot create early eligibility
+PASS 16 Eligible display comes only from existing evaluated decision
+PASS 17 Late enrollment clears eligibility
+PASS 18 Late join cannot reset session deadline
+PASS 19 New absence starts fresh full grace
+PASS 20 Third device cancels countdown
+PASS 21 Expired session never shows current presence
+PASS 22 Receiver terminal evidence fails closed
+PASS 23 Countdown clipped to original session deadline
+PASS 24 Minute and extended-session timer formatting
+PASS 25 Worker pairs typed waiting snapshot with existing text
+PASS 26 Worker snapshot tracks real authenticated enrollment
+PASS 27 Stop releases worker and revokes ticket
+All 27 live display assertions passed.
